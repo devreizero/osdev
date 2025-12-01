@@ -1,0 +1,9 @@
+title: "osdev"
+description: "This repository contains things related to OSDev that I finds out"
+theme: minima
+plugins:
+  - jekyll-feed
+
+# GitHub Pages config
+url: "https://devreizero.github.io"
+baseurl: "/osdev"
